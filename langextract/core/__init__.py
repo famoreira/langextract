@@ -28,4 +28,6 @@ __all__ = [
     "schema",
     "data",
     "tokenizer",
+    "json_lenient",
+    "text_sanitizer",
 ]
